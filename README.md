@@ -52,32 +52,10 @@ This tool is for educational purposes only. The developer is not responsible for
 ## ✍️ Mohammed Ameen Saleh Albareda
 Advanced AI Solutions Specialist | Cybersecurity Expert  
 
-[GitHub](https://github.com/775503801) | [LinkedIn](https://www.linkedin.com/in/Mohammed-Albareda) | [Instagram](https://www.instagram.com/mhmd.lbrdh?igsh=a2J4aXVidHpsb3Yw) | [Facebook](https://www.facebook.com/share/18Gh1EKFnP/)  
+[GitHub](https://github.com/mohammed-albareda) | [LinkedIn](https://www.linkedin.com/in/Mohammed-Albareda) | [Instagram](https://www.instagram.com/mhmd.lbrdh?igsh=a2J4aXVidHpsb3Yw) | [Facebook](https://www.facebook.com/share/18Gh1EKFnP/)  
 
 📧 mohmmedas2004@gmail.com | 📱 +967775503801
 
 *Designing innovative AI solutions while securing digital systems to drive smart and safe technology.*
 
 ---
-
-#التقرير بالعربية
-
-## نبذة عن المشروع
-**WormGPT Ultimate** هو تطبيق ديسكتوب متطور للذكاء الاصطناعي، يركز على سهولة الاستخدام واحترافية الواجهة. يدعم التطبيق اللغة العربية بشكل كامل (RTL) ويتميز بقدرته على تذكر سياق الحديث وحفظ المحادثات تلقائياً.
-
-## أهم المميزات:
-1. **الذاكرة:** البوت يتذكر كلامك السابق في نفس الجلسة.
-2. **برمجة احترافية:** صناديق أكواد برمجية منسقة مع أزرار نسخ سريعة.
-3. **واجهة عصرية:** تصميم Dark Mode جذاب مع قائمة جانبية لإدارة المحادثات.
-4. **دعم العربية:** ترتيب النص من اليمين لليسار بشكل صحيح.
-
-
-## ✍️ تطوير المهندس
-## ✍️ محمد أمين صالح البارده
-أخصائي حلول الذكاء الاصطناعي المتقدمة | متخصص في أمن سيبراني  
-
-[GitHub](https://github.com/mohammed-albareda) | [LinkedIn](https://www.linkedin.com/in/Mohammed-Albareda) | [Instagram](https://www.instagram.com/mhmd.lbrdh?igsh=a2J4aXVidHpsb3Yw) | [Facebook](https://www.facebook.com/share/18Gh1EKFnP/)  
-
-📧 mohmmedas2004@gmail.com | 📱 +967775503801
-
-*أبتكر حلول ذكاء اصطناعي متقدمة وأؤمن الأنظمة الرقمية لتعزيز الأداء وحماية المعلومات.*
